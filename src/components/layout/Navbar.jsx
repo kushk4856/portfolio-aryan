@@ -130,7 +130,7 @@ export default function Navbar() {
                 return (
                   <li key={link.id}>
                     <a
-                      href={`/#${link.id}`}
+                      href={`${import.meta.env.BASE_URL}#${link.id}`}
                       onClick={(e) => handleSectionClick(e, link.id)}
                       style={{
                         position: 'relative',
@@ -233,7 +233,7 @@ export default function Navbar() {
             {NAV_LINKS.map((link, idx) => (
               <motion.a
                 key={link.id}
-                href={`/#${link.id}`}
+                href={`${import.meta.env.BASE_URL}#${link.id}`}
                 onClick={(e) => handleSectionClick(e, link.id)}
                 initial={{ opacity: 0, x: 24 }}
                 animate={{ opacity: 1, x: 0 }}

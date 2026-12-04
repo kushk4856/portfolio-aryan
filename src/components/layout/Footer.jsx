@@ -62,8 +62,8 @@ export default function Footer() {
                 Quick Links
               </h3>
               <ul style={{ listStyle: 'none', display: 'grid', gap: 8, fontSize: '0.9rem', color: 'var(--text-secondary)' }}>
-                <li><a href="/#about">About</a></li>
-                <li><a href="/#skills">Skills</a></li>
+                <li><Link to="/#about">About</Link></li>
+                <li><Link to="/#skills">Skills</Link></li>
                 <li><Link to="/projects">All Projects</Link></li>
                 <li><Link to="/resume">Resume</Link></li>
                 {blog.enabled && <li><Link to="/blog">Blog</Link></li>}

@@ -54,7 +54,7 @@ export default function App() {
     <ThemeProvider>
       <ToastProvider>
         <MotionConfig reducedMotion="user">
-          <BrowserRouter>
+          <BrowserRouter basename={import.meta.env.BASE_URL}>
             <AppShell />
           </BrowserRouter>
         </MotionConfig>
