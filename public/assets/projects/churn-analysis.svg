@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e1526" />
+      <stop offset="100%" stop-color="#070a12" />
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="380" rx="14" fill="url(#bg)" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" />
+
+  <rect x="20" y="20" width="560" height="40" rx="8" fill="rgba(255,255,255,0.03)" />
+  <circle cx="45" cy="40" r="5" fill="#ef4444" opacity="0.8" />
+  <circle cx="62" cy="40" r="5" fill="#f59e0b" opacity="0.8" />
+  <circle cx="79" cy="40" r="5" fill="#10b981" opacity="0.8" />
+  <text x="110" y="44" font-family="-apple-system, sans-serif" font-size="12" fill="#94a3b8">Customer Cohort Retention &amp; Churn Engine</text>
+  <rect x="470" y="28" width="95" height="24" rx="12" fill="rgba(56, 189, 248, 0.15)" />
+  <text x="517" y="44" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#38bdf8" font-weight="600">AUC: 0.94</text>
+
+  <g transform="translate(20, 75)">
+    <rect x="0" y="0" width="175" height="65" rx="8" fill="rgba(30, 41, 59, 0.4)" stroke="rgba(255,255,255,0.05)" />
+    <text x="15" y="25" font-family="sans-serif" font-size="11" fill="#64748b">Retention Rate</text>
+    <text x="15" y="52" font-family="sans-serif" font-size="20" fill="#38bdf8" font-weight="bold">78.4%</text>
+    <text x="95" y="50" font-family="sans-serif" font-size="11" fill="#10b981">▲ +12.4%</text>
+
+    <rect x="190" y="0" width="180" height="65" rx="8" fill="rgba(30, 41, 59, 0.4)" stroke="rgba(255,255,255,0.05)" />
+    <text x="205" y="25" font-family="sans-serif" font-size="11" fill="#64748b">Predicted Churn</text>
+    <text x="205" y="52" font-family="sans-serif" font-size="20" fill="#f43f5e" font-weight="bold">4.2%</text>
+    <text x="270" y="50" font-family="sans-serif" font-size="11" fill="#10b981">▼ -8.1%</text>
+
+    <rect x="385" y="0" width="175" height="65" rx="8" fill="rgba(30, 41, 59, 0.4)" stroke="rgba(255,255,255,0.05)" />
+    <text x="400" y="25" font-family="sans-serif" font-size="11" fill="#64748b">LTV Saved</text>
+    <text x="400" y="52" font-family="sans-serif" font-size="20" fill="#e2e8f0" font-weight="bold">$184.2K</text>
+  </g>
+
+  <g transform="translate(20, 160)">
+    <rect x="0" y="0" width="560" height="195" rx="8" fill="rgba(15, 23, 42, 0.6)" stroke="rgba(255,255,255,0.04)" />
+    <line x1="30" y1="40" x2="530" y2="40" stroke="rgba(255,255,255,0.05)" stroke-dasharray="3 3" />
+    <line x1="30" y1="85" x2="530" y2="85" stroke="rgba(255,255,255,0.05)" stroke-dasharray="3 3" />
+    <line x1="30" y1="130" x2="530" y2="130" stroke="rgba(255,255,255,0.05)" stroke-dasharray="3 3" />
+
+    <path d="M 40 140 Q 120 120 180 80 T 320 60 T 420 40 T 520 25 L 520 160 L 40 160 Z" fill="url(#areaGrad)" />
+    <path d="M 40 140 Q 120 120 180 80 T 320 60 T 420 40 T 520 25" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" />
+
+    <circle cx="180" cy="80" r="5" fill="#38bdf8" stroke="#fff" stroke-width="2" />
+    <circle cx="320" cy="60" r="5" fill="#818cf8" stroke="#fff" stroke-width="2" />
+    <circle cx="520" cy="25" r="5" fill="#c084fc" stroke="#fff" stroke-width="2" />
+
+    <text x="40" y="180" font-family="monospace" font-size="10" fill="#64748b">W1</text>
+    <text x="180" y="180" font-family="monospace" font-size="10" fill="#64748b">W4</text>
+    <text x="320" y="180" font-family="monospace" font-size="10" fill="#64748b">W8</text>
+    <text x="520" y="180" font-family="monospace" font-size="10" fill="#64748b">W12</text>
+  </g>
+</svg>

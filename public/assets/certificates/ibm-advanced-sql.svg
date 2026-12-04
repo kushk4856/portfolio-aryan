@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <linearGradient id="ibmBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="50%" stop-color="#161b22" />
+      <stop offset="100%" stop-color="#0a0d12" />
+    </linearGradient>
+    <linearGradient id="purpGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="50%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#e879f9" />
+    </linearGradient>
+  </defs>
+
+  <rect x="10" y="10" width="780" height="540" rx="12" fill="url(#ibmBgGrad)" stroke="url(#purpGrad)" stroke-width="2.5" />
+  <rect x="25" y="25" width="750" height="510" rx="8" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" />
+
+  <g transform="translate(400, 80)">
+    <circle cx="0" cy="0" r="30" fill="rgba(168, 85, 247, 0.15)" stroke="url(#purpGrad)" stroke-width="2" />
+    <ellipse cx="0" cy="-10" rx="14" ry="4" fill="none" stroke="#c084fc" stroke-width="2" />
+    <path d="M -14 -10 L -14 -2 A 14 4 0 0 0 14 -2 L 14 -10" fill="none" stroke="#c084fc" stroke-width="2" />
+    <path d="M -14 -2 L -14 6 A 14 4 0 0 0 14 6 L 14 -2" fill="none" stroke="#c084fc" stroke-width="2" />
+    <path d="M -14 6 L -14 14 A 14 4 0 0 0 14 14 L 14 6" fill="none" stroke="#c084fc" stroke-width="2" />
+  </g>
+
+  <text x="400" y="145" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" letter-spacing="4" fill="#d8b4fe" font-weight="600">IBM SKILLS NETWORK &amp; DB ARCHITECTURE</text>
+  <text x="400" y="195" text-anchor="middle" font-family="'Georgia', serif" font-size="28" fill="#f8fafc" font-weight="bold">Advanced SQL &amp; Complex Query Optimization</text>
+  <text x="400" y="222" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#a855f7" letter-spacing="1">RELATIONAL DATA &amp; WINDOW FUNCTIONS MASTERY</text>
+  <text x="400" y="270" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#64748b">Granted to</text>
+  
+  <text x="400" y="315" text-anchor="middle" font-family="'Georgia', serif" font-size="26" fill="url(#purpGrad)" font-style="italic" font-weight="600">Aryan Sharma</text>
+  <line x1="260" y1="330" x2="540" y2="330" stroke="rgba(192, 132, 252, 0.4)" stroke-width="1" />
+
+  <text x="400" y="370" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94a3b8">
+    <tspan x="400" dy="0">For exceptional achievement in CTEs, Window Aggregations, Indexing Strategies,</tspan>
+    <tspan x="400" dy="20">Stored Procedures, Query Optimization &amp; Transaction Isolation.</tspan>
+  </text>
+
+  <g transform="translate(400, 425)">
+    <rect x="-240" y="0" width="110" height="24" rx="12" fill="rgba(168, 85, 247, 0.1)" stroke="rgba(168, 85, 247, 0.3)" />
+    <text x="-185" y="16" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#d8b4fe" font-weight="600">Recursive CTEs</text>
+
+    <rect x="-110" y="0" width="105" height="24" rx="12" fill="rgba(168, 85, 247, 0.1)" stroke="rgba(168, 85, 247, 0.3)" />
+    <text x="-57" y="16" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#d8b4fe" font-weight="600">Window Functions</text>
+
+    <rect x="15" y="0" width="105" height="24" rx="12" fill="rgba(168, 85, 247, 0.1)" stroke="rgba(168, 85, 247, 0.3)" />
+    <text x="67" y="16" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#d8b4fe" font-weight="600">Query Plans</text>
+
+    <rect x="140" y="0" width="100" height="24" rx="12" fill="rgba(168, 85, 247, 0.1)" stroke="rgba(168, 85, 247, 0.3)" />
+    <text x="190" y="16" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#d8b4fe" font-weight="600">PostgreSQL / MySQL</text>
+  </g>
+
+  <line x1="80" y1="480" x2="720" y2="480" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+  <text x="100" y="508" font-family="monospace" font-size="11" fill="#64748b">IBM ID: IBM-SQL-ADV-4720</text>
+  <text x="400" y="508" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#10b981">✓ VERIFIED BADGE</text>
+  <text x="700" y="508" text-anchor="end" font-family="sans-serif" font-size="11" fill="#64748b">ISSUED: 2024</text>
+</svg>

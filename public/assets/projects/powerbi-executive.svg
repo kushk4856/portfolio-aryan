@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+  <defs>
+    <linearGradient id="pbiBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1326" />
+      <stop offset="100%" stop-color="#050914" />
+    </linearGradient>
+    <linearGradient id="barG1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="barG2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="380" rx="14" fill="url(#pbiBg)" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" />
+
+  <rect x="20" y="20" width="560" height="40" rx="8" fill="rgba(255,255,255,0.03)" />
+  <rect x="35" y="32" width="16" height="16" rx="3" fill="#f59e0b" />
+  <text x="62" y="44" font-family="-apple-system, sans-serif" font-size="12" fill="#f1f5f9" font-weight="600">Enterprise Revenue &amp; Regional Performance</text>
+  <text x="560" y="44" text-anchor="end" font-family="monospace" font-size="11" fill="#10b981">LIVE REFRESH: OK</text>
+
+  <g transform="translate(20, 75)">
+    <rect x="0" y="0" width="130" height="58" rx="6" fill="rgba(30, 41, 59, 0.4)" />
+    <text x="12" y="22" font-family="sans-serif" font-size="10" fill="#94a3b8">TOTAL GMV</text>
+    <text x="12" y="45" font-family="sans-serif" font-size="18" fill="#38bdf8" font-weight="bold">$4.82M</text>
+
+    <rect x="142" y="0" width="130" height="58" rx="6" fill="rgba(30, 41, 59, 0.4)" />
+    <text x="154" y="22" font-family="sans-serif" font-size="10" fill="#94a3b8">PROFIT MARGIN</text>
+    <text x="154" y="45" font-family="sans-serif" font-size="18" fill="#10b981" font-weight="bold">32.4%</text>
+
+    <rect x="285" y="0" width="130" height="58" rx="6" fill="rgba(30, 41, 59, 0.4)" />
+    <text x="297" y="22" font-family="sans-serif" font-size="10" fill="#94a3b8">ORDER VOLUME</text>
+    <text x="297" y="45" font-family="sans-serif" font-size="18" fill="#f59e0b" font-weight="bold">142,500</text>
+
+    <rect x="428" y="0" width="132" height="58" rx="6" fill="rgba(30, 41, 59, 0.4)" />
+    <text x="440" y="22" font-family="sans-serif" font-size="10" fill="#94a3b8">DAX MEASURES</text>
+    <text x="440" y="45" font-family="sans-serif" font-size="18" fill="#c084fc" font-weight="bold">48 Active</text>
+  </g>
+
+  <g transform="translate(20, 148)">
+    <rect x="0" y="0" width="310" height="210" rx="8" fill="rgba(15, 23, 42, 0.6)" stroke="rgba(255,255,255,0.04)" />
+    <text x="20" y="28" font-family="sans-serif" font-size="12" fill="#cbd5e1" font-weight="600">Regional Sales Target vs Actual</text>
+    
+    <text x="20" y="65" font-family="sans-serif" font-size="11" fill="#94a3b8">North America</text>
+    <rect x="110" y="54" width="180" height="14" rx="3" fill="rgba(255,255,255,0.06)" />
+    <rect x="110" y="54" width="158" height="14" rx="3" fill="url(#barG1)" />
+    
+    <text x="20" y="105" font-family="sans-serif" font-size="11" fill="#94a3b8">Europe (EMEA)</text>
+    <rect x="110" y="94" width="180" height="14" rx="3" fill="rgba(255,255,255,0.06)" />
+    <rect x="110" y="94" width="132" height="14" rx="3" fill="url(#barG1)" />
+
+    <text x="20" y="145" font-family="sans-serif" font-size="11" fill="#94a3b8">Asia Pacific</text>
+    <rect x="110" y="134" width="180" height="14" rx="3" fill="rgba(255,255,255,0.06)" />
+    <rect x="110" y="134" width="170" height="14" rx="3" fill="url(#barG2)" />
+
+    <text x="20" y="185" font-family="sans-serif" font-size="11" fill="#94a3b8">LATAM</text>
+    <rect x="110" y="174" width="180" height="14" rx="3" fill="rgba(255,255,255,0.06)" />
+    <rect x="110" y="174" width="85" height="14" rx="3" fill="url(#barG1)" />
+  </g>
+
+  <g transform="translate(345, 148)">
+    <rect x="0" y="0" width="235" height="210" rx="8" fill="rgba(15, 23, 42, 0.6)" stroke="rgba(255,255,255,0.04)" />
+    <text x="20" y="28" font-family="sans-serif" font-size="12" fill="#cbd5e1" font-weight="600">Product Categories</text>
+    
+    <circle cx="117" cy="115" r="55" fill="none" stroke="#1e293b" stroke-width="22" />
+    <circle cx="117" cy="115" r="55" fill="none" stroke="#38bdf8" stroke-width="22" stroke-dasharray="160 345" stroke-dashoffset="0" />
+    <circle cx="117" cy="115" r="55" fill="none" stroke="#a855f7" stroke-width="22" stroke-dasharray="95 345" stroke-dashoffset="-160" />
+    <circle cx="117" cy="115" r="55" fill="none" stroke="#f59e0b" stroke-width="22" stroke-dasharray="90 345" stroke-dashoffset="-255" />
+
+    <text x="117" y="112" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#f8fafc" font-weight="bold">+28%</text>
+    <text x="117" y="128" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#64748b">YoY Growth</text>
+  </g>
+</svg>

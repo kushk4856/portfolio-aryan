@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <linearGradient id="msBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071724" />
+      <stop offset="50%" stop-color="#0c2339" />
+      <stop offset="100%" stop-color="#050e18" />
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="pbiGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2c811" />
+      <stop offset="100%" stop-color="#e29b00" />
+    </linearGradient>
+  </defs>
+
+  <rect x="10" y="10" width="780" height="540" rx="12" fill="url(#msBgGrad)" stroke="url(#cyanGrad)" stroke-width="2.5" />
+  <rect x="25" y="25" width="750" height="510" rx="8" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" />
+
+  <g transform="translate(400, 80)">
+    <circle cx="0" cy="0" r="30" fill="rgba(242, 200, 17, 0.15)" stroke="url(#pbiGold)" stroke-width="2" />
+    <rect x="-14" y="2" width="6" height="12" rx="1" fill="#f2c811" />
+    <rect x="-4" y="-7" width="6" height="21" rx="1" fill="#f2c811" />
+    <rect x="6" y="-14" width="6" height="28" rx="1" fill="#f2c811" />
+  </g>
+
+  <text x="400" y="145" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" letter-spacing="4" fill="#67e8f9" font-weight="600">MICROSOFT CERTIFIED ASSOCIATE</text>
+  <text x="400" y="195" text-anchor="middle" font-family="'Georgia', serif" font-size="28" fill="#f8fafc" font-weight="bold">Power BI Data Analyst (PL-300)</text>
+  <text x="400" y="222" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#f2c811" letter-spacing="1">EXAM PL-300: CERTIFIED PROFESSIONAL</text>
+  <text x="400" y="270" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#64748b">Awarded with distinction to</text>
+  
+  <text x="400" y="315" text-anchor="middle" font-family="'Georgia', serif" font-size="26" fill="url(#cyanGrad)" font-style="italic" font-weight="600">Aryan Sharma</text>
+  <line x1="260" y1="330" x2="540" y2="330" stroke="rgba(34, 211, 238, 0.4)" stroke-width="1" />
+
+  <text x="400" y="370" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94a3b8">
+    <tspan x="400" dy="0">Demonstrated professional competency in Preparing Data, Modeling Data with DAX,</tspan>
+    <tspan x="400" dy="20">Visualizing Data, and Deploying Enterprise Reporting Dashboards.</tspan>
+  </text>
+
+  <g transform="translate(400, 425)">
+    <rect x="-240" y="0" width="110" height="24" rx="12" fill="rgba(34, 211, 238, 0.1)" stroke="rgba(34, 211, 238, 0.3)" />
+    <text x="-185" y="16" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#22d3ee" font-weight="600">DAX Calculations</text>
+
+    <rect x="-110" y="0" width="105" height="24" rx="12" fill="rgba(34, 211, 238, 0.1)" stroke="rgba(34, 211, 238, 0.3)" />
+    <text x="-57" y="16" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#22d3ee" font-weight="600">Star Schemas</text>
+
+    <rect x="15" y="0" width="105" height="24" rx="12" fill="rgba(34, 211, 238, 0.1)" stroke="rgba(34, 211, 238, 0.3)" />
+    <text x="67" y="16" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#22d3ee" font-weight="600">Power Query M</text>
+
+    <rect x="140" y="0" width="100" height="24" rx="12" fill="rgba(34, 211, 238, 0.1)" stroke="rgba(34, 211, 238, 0.3)" />
+    <text x="190" y="16" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#22d3ee" font-weight="600">KPI Visuals</text>
+  </g>
+
+  <line x1="80" y1="480" x2="720" y2="480" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+  <text x="100" y="508" font-family="monospace" font-size="11" fill="#64748b">CERT ID: MSFT-PL300-8842</text>
+  <text x="400" y="508" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#10b981">✓ VERIFIED BADGE</text>
+  <text x="700" y="508" text-anchor="end" font-family="sans-serif" font-size="11" fill="#64748b">ISSUED: 2024</text>
+</svg>
