@@ -296,6 +296,9 @@ export default function ProjectsSection({ activeFilter = 'All', onFilterChange }
           .project-bento-card {
             grid-template-columns: 1fr !important;
           }
+          .project-card-media {
+            min-height: 200px !important;
+          }
           .projects-three-grid {
             grid-template-columns: 1fr;
           }

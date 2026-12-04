@@ -94,7 +94,7 @@ export default function ExperienceSection() {
                     }}
                     className="timeline-card"
                   >
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 12 }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 12, flexWrap: 'wrap' }}>
                       <div style={{ display: 'flex', gap: 12, alignItems: 'center' }}>
                         <div
                           style={{

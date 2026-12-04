@@ -64,14 +64,14 @@ export default function ResumePage() {
               }
             }}
             style={{
-              padding: 28,
+              padding: 24,
               borderRadius: 'var(--radius-lg)',
               background: 'var(--bg-surface)',
               border: '1px solid var(--border-subtle)',
               boxShadow: 'var(--shadow-card)',
               cursor: 'pointer',
               position: 'relative',
-              minHeight: 420,
+              minHeight: 340,
               display: 'flex',
               flexDirection: 'column',
               justifyContent: 'space-between',

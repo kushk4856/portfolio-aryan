@@ -147,6 +147,8 @@ export default function ContactSection() {
                 color: 'var(--text-primary)',
                 fontFamily: 'var(--font-mono)',
                 fontSize: '0.84rem',
+                wordBreak: 'break-all',
+                maxWidth: '100%',
                 cursor: 'pointer',
               }}
             >
@@ -199,6 +201,7 @@ export default function ContactSection() {
             data-netlify="true"
             onSubmit={handleSubmit}
             noValidate
+            className="contact-form-card"
             style={{
               padding: 28,
               borderRadius: 'var(--radius-lg)',
@@ -366,6 +369,11 @@ export default function ContactSection() {
         @media (max-width: 900px) {
           .contact-grid {
             grid-template-columns: 1fr;
+          }
+        }
+        @media (max-width: 540px) {
+          .contact-form-card {
+            padding: 20px !important;
           }
         }
       `}</style>

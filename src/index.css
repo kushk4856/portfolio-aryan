@@ -95,6 +95,7 @@
 
 html {
   color-scheme: dark;
+  overflow-x: hidden;
 }
 
 html.lenis, html.lenis body {
@@ -509,10 +510,24 @@ body.lens-active .cursor-aura {
 /* Responsive */
 @media (max-width: 768px) {
   .section {
-    padding: 70px 0;
+    padding: 64px 0;
   }
   .cursor-lens, .cursor-dot, .cursor-aura {
     display: none !important;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .section {
+    padding: 52px 0;
+  }
+  .btn-sm {
+    padding: 7px 13px;
+    font-size: 0.8rem;
   }
 }
 

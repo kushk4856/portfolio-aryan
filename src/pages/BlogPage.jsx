@@ -118,7 +118,7 @@ export default function BlogPage() {
           </h1>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: 22 }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 280px), 1fr))', gap: 22 }}>
           {blog.posts.map((post) => (
             <Link
               key={post.slug}

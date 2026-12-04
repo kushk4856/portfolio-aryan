@@ -33,19 +33,21 @@ export default function AboutSection() {
             initial={{ opacity: 0, x: -36 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.25 }}
-            transition={{ duration: 0.55, ease: 'easeOut' }}
-            onMouseMove={handleMouseMove}
-            onMouseLeave={() => setTilt({ rotateX: 0, rotateY: 0 })}
-            style={{
-              transform: `perspective(900px) rotateX(${tilt.rotateX}deg) rotateY(${tilt.rotateY}deg)`,
-              transition: 'transform 0.18s ease-out',
-              borderRadius: 'var(--radius-lg)',
-              background: 'var(--bg-surface)',
-              border: '1px solid var(--border-subtle)',
-              padding: 18,
-              boxShadow: 'var(--shadow-card)',
-            }}
-          >
+              transition={{ duration: 0.55, ease: 'easeOut' }}
+              onMouseMove={handleMouseMove}
+              onMouseLeave={() => setTilt({ rotateX: 0, rotateY: 0 })}
+              style={{
+                minWidth: 0,
+                transform: `perspective(900px) rotateX(${tilt.rotateX}deg) rotateY(${tilt.rotateY}deg)`,
+                transition: 'transform 0.18s ease-out',
+                borderRadius: 'var(--radius-lg)',
+                background: 'var(--bg-surface)',
+                border: '1px solid var(--border-subtle)',
+                padding: 14,
+                boxShadow: 'var(--shadow-card)',
+                overflow: 'hidden',
+              }}
+            >
             <DataAnalystVisual3D />
           </motion.div>
 

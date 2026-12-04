@@ -280,6 +280,8 @@ export default function CertificationsSection() {
               style={{
                 width: '100%',
                 maxWidth: 640,
+                maxHeight: '90vh',
+                overflowY: 'auto',
                 borderRadius: 'var(--radius-lg)',
                 background: 'var(--bg-surface)',
                 border: '1px solid var(--border-active)',
@@ -379,14 +381,14 @@ export default function CertificationsSection() {
         }
         .cert-flip-wrap {
           perspective: 1100px;
-          min-height: 245px;
+          min-height: 270px;
           cursor: pointer;
         }
         .cert-flip-inner {
           position: relative;
           width: 100%;
           height: 100%;
-          min-height: 245px;
+          min-height: 270px;
           transform-style: preserve-3d;
           transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
         }
@@ -444,6 +446,12 @@ export default function CertificationsSection() {
         @media (max-width: 960px) {
           .certs-grid {
             grid-template-columns: 1fr;
+          }
+        }
+        @media (max-width: 480px) {
+          .cert-flip-wrap,
+          .cert-flip-inner {
+            min-height: 295px;
           }
         }
       `}</style>

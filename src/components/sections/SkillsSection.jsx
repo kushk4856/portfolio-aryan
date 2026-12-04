@@ -112,7 +112,7 @@ export default function SkillsSection({ onSelectSkillFilter }) {
           layout
           style={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))',
+            gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 220px), 1fr))',
             gap: 14,
             marginBottom: 36,
           }}
@@ -186,6 +186,7 @@ export default function SkillsSection({ onSelectSkillFilter }) {
                   <AnimatePresence>
                     {isHovered && (
                       <motion.div
+                        className="skill-hover-tooltip"
                         initial={{ opacity: 0, y: 6 }}
                         animate={{ opacity: 1, y: 0 }}
                         exit={{ opacity: 0, y: 4 }}
@@ -258,9 +259,9 @@ export default function SkillsSection({ onSelectSkillFilter }) {
             </pre>
 
             <div
+              className="sql-output-pane"
               style={{
                 padding: '14px 20px',
-                borderLeft: '1px solid rgba(255,255,255,0.08)',
                 fontFamily: 'var(--font-mono)',
                 fontSize: '0.78rem',
                 color: '#cbd5e1',
@@ -290,9 +291,21 @@ export default function SkillsSection({ onSelectSkillFilter }) {
           display: grid;
           grid-template-columns: 1fr 1fr;
         }
+        .sql-output-pane {
+          border-left: 1px solid rgba(255,255,255,0.08);
+        }
+        @media (hover: none) {
+          .skill-hover-tooltip {
+            display: none !important;
+          }
+        }
         @media (max-width: 768px) {
           .sql-split-grid {
             grid-template-columns: 1fr;
+          }
+          .sql-output-pane {
+            border-left: none;
+            border-top: 1px solid rgba(255,255,255,0.08);
           }
         }
       `}</style>

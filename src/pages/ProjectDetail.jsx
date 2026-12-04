@@ -496,7 +496,7 @@ export default function ProjectDetail() {
               {/* 8. Key Insights */}
               <section id="insights">
                 <h2 style={subHeadingStyle}>Key Insights</h2>
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(190px, 1fr))', gap: 16 }}>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 180px), 1fr))', gap: 16 }}>
                   {project.insights.map((ins, i) => (
                     <div
                       key={i}
